@@ -1,0 +1,356 @@
+
+**** 02/14/13 12:33:49 ******* PSpice 16.2.0 (Oct 2008) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TR"  [ C:\Users\a0199733\Documents\makeDS\TPA6211A1\Active_Work\PSPICE\TPA6211A1_PSPICE_AIO\TPA6211A1-PSpice
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "TR.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../tpa6211a1.lib" 
+* From [PSPICE NETLIST] section of C:\Cadence\SPB_16.2\tools\PSpice\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 1000us 0 10n 
+.PROBE V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TPA6211A1
+V_Vprw1         SVDD 0 5Vdc
+R_RCM1         N15026142 N15026014  10G TC=0,0 
+E_E4         VOCM 0 N15026142 0 1
+R_R10         VOCM VINP  100G TC=0,0 
+X_U1         N15026442 N15026472 N15029399 SVDD 0 SDZ OUTP OUTN TPA6211A1
+C_Cinp         N15029399 0  0.1n  TC=0,0 
+R_RCM2         N15026100 N15026142  10G TC=0,0 
+V_V3         VINP VINN  
++PULSE -800m 800m 0 1n 1n 50u 100u
+E_E2         N15026014 0 SVDD 0 1
+R_R11         VOCM VINN  100G TC=0,0 
+R_Rg2         VINN N15026472  10k TC=0,0 
+V_V2         SDZ 0  
++PWL 0 0 40u 0 40.01u 5 1m 5 91.00010m 0 991m 0 
+R_Rg1         VINP N15026442  10k TC=0,0 
+V_Vpd3         SVSS 0 0Vdc
+E_E3         N15026100 0 SVSS 0 1
+R_R13         OUTP OUTN  8 TC=0,0 
+
+**** RESUMING TR.cir ****
+.END
+
+**** 02/14/13 12:33:49 ******* PSpice 16.2.0 (Oct 2008) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TR"  [ C:\Users\a0199733\Documents\makeDS\TPA6211A1\Active_Work\PSPICE\TPA6211A1_PSPICE_AIO\TPA6211A1-PSpice
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_FDA_U14.DVN 
+          IS  100.000000E-18 
+          KF   44.721360E-12 
+
+
+               X_U1.X_FDA_Ud10.DNOM 
+          IS    1.000000E-15 
+           N    1.000000E-03 
+          RS    1.000000E-03 
+          TT   10.000000E-12 
+         CJO    1.000000E-18 
+
+
+               X_U1.X_FDA_Ud11.DNOM 
+          IS    1.000000E-15 
+           N    1.000000E-03 
+          RS    1.000000E-03 
+          TT   10.000000E-12 
+         CJO    1.000000E-18 
+
+
+               X_U1.X_FDA_Ud1.DNOM 
+          IS    1.000000E-15 
+           N    1.000000E-03 
+          RS    1.000000E-03 
+          TT   10.000000E-12 
+         CJO    1.000000E-18 
+
+
+               X_U1.X_FDA_Ud2.DNOM 
+          IS    1.000000E-15 
+           N    1.000000E-03 
+          RS    1.000000E-03 
+          TT   10.000000E-12 
+         CJO    1.000000E-18 
+
+
+               X_U1.X_FDA_Ud3.DNOM 
+          IS    1.000000E-15 
+           N    1.000000E-03 
+          RS    1.000000E-03 
+          TT   10.000000E-12 
+         CJO    1.000000E-18 
+
+
+               X_U1.X_FDA_Ud4.DNOM             X_U1.X_U5.DNOM  
+          IS    1.000000E-15                    1.000000E-15 
+           N    1.000000E-03                    1.000000E-03 
+          RS    1.000000E-03                    1.000000E-03 
+          TT   10.000000E-12                   10.000000E-12 
+         CJO    1.000000E-18                    1.000000E-18 
+
+
+**** 02/14/13 12:33:49 ******* PSpice 16.2.0 (Oct 2008) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TR"  [ C:\Users\a0199733\Documents\makeDS\TPA6211A1\Active_Work\PSPICE\TPA6211A1_PSPICE_AIO\TPA6211A1-PSpice
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_FDA_U13.Sm1 
+         RON    1.000000E-03 
+        ROFF    1.000000E+06 
+         VON     .1          
+        VOFF    -.1          
+
+
+               X_U1.X_FDA_U13.Sm2 
+         RON    1.000000E-03 
+        ROFF    1.000000E+06 
+         VON    -.1          
+        VOFF     .1          
+
+
+               X_U1.X_FDA_U11.Sm1 
+         RON    1.000000E-03 
+        ROFF    1.000000E+06 
+         VON     .1          
+        VOFF    -.1          
+
+
+               X_U1.X_FDA_U11.Sm2 
+         RON    1.000000E-03 
+        ROFF    1.000000E+06 
+         VON    -.1          
+        VOFF     .1          
+
+
+**** 02/14/13 12:33:49 ******* PSpice 16.2.0 (Oct 2008) ******* ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-TR"  [ C:\Users\a0199733\Documents\makeDS\TPA6211A1\Active_Work\PSPICE\TPA6211A1_PSPICE_AIO\TPA6211A1-PSpice
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(  SDZ)    0.0000  ( OUTN)    1.2500  ( OUTP)    1.2500  ( SVDD)    5.0000      
+
+( SVSS)    0.0000  ( VINN)    1.6464  ( VINP)     .8464  ( VOCM)    2.5000      
+
+(X_U1.SDZ)    0.0000                  (N15026014)    5.0000                     
+
+(N15026100)    0.0000                 (N15026142)    2.5000                     
+
+(N15026442)     .9264                 (N15026472)    1.5664                     
+
+(N15029399) 31.87E-18                 (X_U1.VOCM)    2.5000                     
+
+(X_U1.FDA_CMV)    1.2500              (X_U1.FDA_INP2)     .9264                 
+
+(X_U1.N14957208)    5.0000            (X_U1.N14957282)    0.0000                
+
+(X_U1.N14957324)    2.5000            (X_U1.N14969481)-1.457E-30                
+
+(X_U1.N14969489)     .5000            (X_U1.N14969595)    0.0000                
+
+(X_U1.N14969599)    0.0000            (X_U1.X_U2.YINT)    0.0000                
+
+(X_U1.X_U4.Yint)    0.0000            (X_U1.FDA_VIMON1)-6.310E-06               
+
+(X_U1.FDA_VIMON2) 6.490E-06           (X_U1.FDA_VCC_BUF)    5.0000              
+
+(X_U1.FDA_VEE_BUF)    0.0000          (X_U1.X_FDA_U14.3)    0.0000              
+
+(X_U1.X_FDA_U14.4)    0.0000          (X_U1.X_FDA_U14.5)    0.0000              
+
+(X_U1.X_FDA_U14.6)    0.0000          (X_U1.X_FDA_U14.7)     .8338              
+
+(X_U1.X_FDA_U14.8)     .8338          (X_U1.X_FDA_U26.1)    2.5000              
+
+(X_U1.X_FDA_U26.2)    2.5000          (X_U1.X_FDA_U27.1)    2.5003              
+
+(X_U1.X_FDA_U27.2)    2.5000          (X_U1.FDA_INP_CMRR)     .9261             
+
+(X_U1.FDA_ucm_NET1)    2.5000         (X_U1.FDA_ucm_NET2)    1.2500             
+
+(X_U1.FDA_ucm_VOCM)    1.2500         (X_U1.FDA_GND_FLOAT)    2.5000            
+
+(X_U1.FDA_N15166655)    1.5667        (X_U1.FDA_N15166801)     .9261            
+
+(X_U1.FDA_N15166915)    1.2500        (X_U1.FDA_N15166939)    1.5667            
+
+(X_U1.FDA_N15167411)    1.2500        (X_U1.FDA_N15167691)    1.0000            
+
+(X_U1.FDA_N15167697)    1.0000        (X_U1.FDA_N15167879)    1.2500            
+
+(X_U1.FDA_N15167971)    1.5667        (X_U1.FDA_N15168077)    1.2500            
+
+(X_U1.FDA_N151673851)    1.2500       (X_U1.FDA_N151678970)    1.2500           
+
+(X_U1.X_FDA_U11.NET10)    2.5000      (X_U1.X_FDA_U11.NET11)    2.4998          
+
+(X_U1.X_FDA_U11.NET19)    2.5000      (X_U1.X_FDA_U13.NET10)    2.5000          
+
+(X_U1.X_FDA_U13.NET11)    2.4998      (X_U1.X_FDA_U13.NET19)    2.5000          
+
+(X_U1.FDA_ucm_N15101113)    1.2500    (X_U1.FDA_ucm_N15101187)    1.2500        
+
+(X_U1.FDA_ucm_N15101229)    1.2500    (X_U1.X_FDA_U41.VDD_CLP)    1.9500        
+
+(X_U1.X_FDA_U41.VSS_CLP)   -2.0500    (X_U1.X_FDA_U42.VDD_CLP)    1.9500        
+
+(X_U1.X_FDA_U42.VSS_CLP)   -2.0500    
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_Vprw1      8.003E-08
+    V_V3         8.000E-06
+    V_V2         0.000E+00
+    V_Vpd3       0.000E+00
+    X_U1.V_V1    0.000E+00
+    X_U1.V_FDA_ucm_Vos_cm   0.000E+00
+    X_U1.V_FDA_Vos4   1.592E-12
+    X_U1.V_FDA_Vos5   1.592E-12
+    X_U1.V_FDA_Vos   8.999E-08
+    X_U1.X_FDA_U37.VSENSE   6.490E-06
+    X_U1.X_FDA_U34.VSENSE  -6.310E-06
+
+    TOTAL POWER DISSIPATION   6.00E-06  WATTS
+
+Reducing minimum delta to make the circuit converge.
+Reducing minimum delta to make the circuit converge.
+Reducing minimum delta to make the circuit converge.
+Reducing minimum delta to make the circuit converge.
+
+ERROR -- Convergence problem in transient analysis at Time =  150.0E-06
+         Time step =  58.45E-21, minimum allowable step size =  1.000E-18
+
+  These supply currents failed to converge:
+
+    I(X_U1.E_FDA_ucm_E3)      =  -165.94uA  \   -7.629uA
+    I(X_U1.X_FDA_U14.E3)      =   234.73nA  \   236.06nA
+    I(X_U1.V_FDA_Vos)         =    89.71nA  \    92.38nA
+
+
+
+  Last node voltages tried were:
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(  SDZ)    5.0000  ( OUTN)     .8494  ( OUTP)    4.0441  ( SVDD)    5.0000      
+
+( SVSS)    0.0000  ( VINN)    2.0896  ( VINP)    2.8390  ( VOCM)    2.5000      
+
+(X_U1.SDZ)    1.0000                  (N15026014)    5.0000                     
+
+(N15026100)    0.0000                 (N15026142)    2.5000                     
+
+(N15026442)    2.4380                 (N15026472)    2.4906                     
+
+(N15029399)     .9179                 (X_U1.VOCM)    2.5000                     
+
+(X_U1.FDA_CMV)     .0533              (X_U1.FDA_INP2)    2.4380                 
+
+(X_U1.N14957208)    5.0000            (X_U1.N14957282)    0.0000                
+
+(X_U1.N14957324)    2.5000            (X_U1.N14969481)    1.0000                
+
+(X_U1.N14969489)     .5000            (X_U1.N14969595)    5.0000                
+
+(X_U1.N14969599)    5.0000            (X_U1.X_U2.YINT)    1.0000                
+
+(X_U1.X_U4.Yint)    1.0000            (X_U1.FDA_VIMON1)     .3994               
+
+(X_U1.FDA_VIMON2)    -.3994           (X_U1.FDA_VCC_BUF)    5.0000              
+
+(X_U1.FDA_VEE_BUF)    0.0000          (X_U1.X_FDA_U14.3)    0.0000              
+
+(X_U1.X_FDA_U14.4)    0.0000          (X_U1.X_FDA_U14.5)    0.0000              
+
+(X_U1.X_FDA_U14.6)    0.0000          (X_U1.X_FDA_U14.7)     .8338              
+
+(X_U1.X_FDA_U14.8)     .8338          (X_U1.X_FDA_U26.1)    4.9913              
+
+(X_U1.X_FDA_U26.2)    4.9913          (X_U1.X_FDA_U27.1)    2.5003              
+
+(X_U1.X_FDA_U27.2)    2.5000          (X_U1.FDA_INP_CMRR)    2.4377             
+
+(X_U1.FDA_ucm_NET1)    2.5000         (X_U1.FDA_ucm_NET2)    2.4467             
+
+(X_U1.FDA_ucm_VOCM)    2.4467         (X_U1.FDA_GND_FLOAT)    2.5000            
+
+(X_U1.FDA_N15166655)     .5000        (X_U1.FDA_N15166801)    2.4377            
+
+(X_U1.FDA_N15166915)    4.4434        (X_U1.FDA_N15166939)-463.6E-06            
+
+(X_U1.FDA_N15167411)    4.4434        (X_U1.FDA_N15167691)    1.0000            
+
+(X_U1.FDA_N15167697)    1.0000        (X_U1.FDA_N15167879)     .4500            
+
+(X_U1.FDA_N15167971)    2.4908        (X_U1.FDA_N15168077)   -4.3369            
+
+(X_U1.FDA_N151673851)    4.0441       (X_U1.FDA_N151678970)     .8494           
+
+(X_U1.X_FDA_U11.NET10)    2.5000      (X_U1.X_FDA_U11.NET11)    2.4998          
+
+(X_U1.X_FDA_U11.NET19)    2.5000      (X_U1.X_FDA_U13.NET10)    2.5000          
+
+(X_U1.X_FDA_U13.NET11)    2.4997      (X_U1.X_FDA_U13.NET19)    2.5000          
+
+(X_U1.FDA_ucm_N15101113)     .8494    (X_U1.FDA_ucm_N15101187)    4.0441        
+
+(X_U1.FDA_ucm_N15101229)    2.4467    (X_U1.X_FDA_U41.VDD_CLP)    1.9500        
+
+(X_U1.X_FDA_U41.VSS_CLP)   -2.0500    (X_U1.X_FDA_U42.VDD_CLP)    1.9500        
+
+(X_U1.X_FDA_U42.VSS_CLP)   -2.0500    
+
+
+**** Interrupt ****

@@ -1,0 +1,2 @@
+* User ngspice configuration for compatibility
+set ngbehavior=pslt

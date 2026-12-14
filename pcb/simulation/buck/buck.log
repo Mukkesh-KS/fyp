@@ -1,0 +1,15 @@
+LTspice 26.0.2 for Windows
+Circuit: E:\ssn\fyp\pcb\simulation\buck\buck.cir
+Start Time: Wed Aug 26 15:46:16 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 9.487 seconds.
+
+Files loaded:
+E:\ssn\fyp\pcb\simulation\buck\buck.cir
+E:\ssn\fyp\pcb\simulation\buck\LM2596_5P0_TRANS.LIB
+

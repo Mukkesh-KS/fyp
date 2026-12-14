@@ -1,0 +1,14 @@
+LTspice 26.0.2 for Windows
+Circuit: E:\ssn\fyp\pcb\simulation\tpa\tpa.cir
+Start Time: Wed Aug 26 15:44:41 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.667 seconds.
+
+Files loaded:
+E:\ssn\fyp\pcb\simulation\tpa\tpa.cir
+

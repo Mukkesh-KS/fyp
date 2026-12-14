@@ -1,0 +1,42 @@
+21:41:37 **** Incremental Build of configuration Debug for project Automotive_gateway_ecu ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Automotive_gateway_ecu.elf" @"objects.list"   -mcpu=cortex-m4 -T"E:\ssn\fyp\firmwar\Automotive_gateway_ecu\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Automotive_gateway_ecu.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Automotive_gateway_ecu.elf
+ 
+arm-none-eabi-size  Automotive_gateway_ecu.elf 
+arm-none-eabi-objdump -h -S Automotive_gateway_ecu.elf  > "Automotive_gateway_ecu.list"
+   text	   data	    bss	    dec	    hex	filename
+  29220	    108	  20804	  50132	   c3d4	Automotive_gateway_ecu.elf
+Finished building: default.size.stdout
+ 
+Finished building: Automotive_gateway_ecu.list
+ 
+21:41:48 **** Incremental Build of configuration Debug for project Automotive_gateway_ecu ****
+make -j8 all 
+arm-none-eabi-size  Automotive_gateway_ecu.elf 
+   text	   data	    bss	    dec	    hex	filename
+  29220	    108	  20804	  50132	   c3d4	Automotive_gateway_ecu.elf
+Finished building: default.size.stdout
+ 
+20:13:39 **** Build of configuration Debug for project nlms ****
+make -j8 all 
+arm-none-eabi-size  nlms.elf 
+   text	   data	    bss	    dec	    hex	filename
+  11400	     36	   4588	  16024	   3e98	nlms.elf
+Finished building: default.size.stdout
+ 
+16:16:49 **** Build of configuration Debug for project nlms ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "nlms.elf" @"objects.list"   -mcpu=cortex-m4 -T"E:\ssn\fyp\firmwar\nlms\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="nlms.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: nlms.elf
+ 
+arm-none-eabi-size  nlms.elf 
+arm-none-eabi-objdump -h -S nlms.elf  > "nlms.list"
+   text	   data	    bss	    dec	    hex	filename
+  11404	     36	   5356	  16796	   419c	nlms.elf
+Finished building: default.size.stdout
+ 
+Finished building: nlms.list
+ 

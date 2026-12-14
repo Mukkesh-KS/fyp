@@ -1,0 +1,6 @@
+1791296789424	Move 'can' to 'drv'
+1791296824842	Rename resource 'can'
+1791296830452	Move 'gpio' to 'drv'
+1791296845954	Rename resource 'can'
+1791296850167	Move 'uart' to 'drv'
+1791312247982	Rename resource 'drv_can2.h'

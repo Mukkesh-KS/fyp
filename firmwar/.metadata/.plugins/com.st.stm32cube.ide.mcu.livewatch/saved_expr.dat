@@ -1,0 +1,4 @@
+HAL_CAN_GetState(&hcan1)
+hcan1.State
+hcan1.ErrorCode
+HAL_CAN_GetError(&hcan1)

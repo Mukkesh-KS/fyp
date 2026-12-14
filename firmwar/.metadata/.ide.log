@@ -1,0 +1,1463 @@
+2026-10-28 16:15:59,747 [INFO] Activator:176 - 
+
+
+2026-10-28 16:15:59,755 [INFO] Activator:177 - !SESSION log4j initialized
+2026-10-28 16:16:11,048 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-10-28 16:16:15,854 [INFO] ApplicationProperties:184 - Using Application install path: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809
+2026-10-28 16:16:15,885 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809\\db\/mcu/
+2026-10-28 16:16:15,885 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809\\db\/plugins/boardmanager/
+2026-10-28 16:16:15,886 [WARN] ApiDb:259 - Overriding images path with different value:  => C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809\\db\/plugins/mcufinder/images/
+2026-10-28 16:16:15,913 [INFO] ApiDb:250 - Set database path to: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder//mcu/
+2026-10-28 16:16:15,916 [INFO] DbMcusAds:125 - Set database path to: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder//mcu/
+2026-10-28 16:16:15,920 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-10-28 16:16:16,133 [INFO] RulesReader:64 - Compatibility file has been processed (297 Rules)
+2026-10-28 16:16:16,284 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809\\db\/mcu/
+2026-10-28 16:16:16,285 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809\\db\/plugins/boardmanager/
+2026-10-28 16:16:16,285 [INFO] ApiDb:261 - Set plugin images path to: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809\\db\/plugins/mcufinder/images/
+2026-10-28 16:16:16,285 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder/ => C:\Users\ksmuk\.stmcufinder\plugins\mcufinder
+2026-10-28 16:16:16,285 [INFO] ApiDb:250 - Set database path to: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder//mcu/
+2026-10-28 16:16:16,285 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder/ => C:\Users\ksmuk\.stmcufinder\plugins\mcufinder
+2026-10-28 16:16:16,285 [INFO] DbMcusAds:125 - Set database path to: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder//mcu/
+2026-10-28 16:16:16,286 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder/ => C:\Users\ksmuk\.stmcufinder\plugins\mcufinder
+2026-10-28 16:16:16,286 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder/ => C:\Users\ksmuk\.stmcufinder\plugins\mcufinder
+2026-10-28 16:16:16,286 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-10-28 16:16:16,463 [INFO] MainPanel:272 - HeapMemory: 268435456
+2026-10-28 16:16:16,641 [INFO] DbMcusXml:78 - Set database path to: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809\\db\/mcu/
+2026-10-28 16:16:16,641 [INFO] ApiDb:274 - Set plugin database path to: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809\\db\/plugins/boardmanager/
+2026-10-28 16:16:16,641 [INFO] ApiDb:261 - Set plugin images path to: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809\\db\/plugins/mcufinder/images/
+2026-10-28 16:16:16,642 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder/ => C:\Users\ksmuk\.stmcufinder\plugins\mcufinder
+2026-10-28 16:16:16,642 [INFO] ApiDb:250 - Set database path to: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder//mcu/
+2026-10-28 16:16:16,642 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder/ => C:\Users\ksmuk\.stmcufinder\plugins\mcufinder
+2026-10-28 16:16:16,642 [INFO] DbMcusAds:125 - Set database path to: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder//mcu/
+2026-10-28 16:16:16,642 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder/ => C:\Users\ksmuk\.stmcufinder\plugins\mcufinder
+2026-10-28 16:16:16,642 [WARN] DbFile:41 - Overriding database path with different value: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder/ => C:\Users\ksmuk\.stmcufinder\plugins\mcufinder
+2026-10-28 16:16:16,642 [INFO] CrossReferenceDbSqlite:203 - Set database path to: C:\Users\ksmuk\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-10-28 16:16:16,673 [INFO] ApplicationProperties:184 - Using Application install path: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809
+2026-10-28 16:16:16,675 [INFO] PluginManage:196 - Search for loadable plugins [exclusion list=, ]
+2026-10-28 16:16:16,678 [INFO] PluginManage:310 - Check plugin analytics
+2026-10-28 16:16:17,033 [INFO] AnalyticsPlugin:253 - Accepted Software Licenses: STM32CubeMX.6.17.0
+2026-10-28 16:16:17,034 [INFO] AnalyticsPlugin:255 - Accepted CMSIS Pack Licenses: 
+2026-10-28 16:16:17,034 [INFO] AnalyticsPlugin:257 - Accepted Firmware Licenses: FW.F4.1.28.0,FW.F7.1.17.0,FW.C0.1.3.0,FW.G4.1.6.0
+2026-10-28 16:16:17,039 [INFO] PluginManage:359 - Loaded plugin analytics (category:tool,tabindex:-1)
+2026-10-28 16:16:17,039 [INFO] PluginManage:310 - Check plugin cadmodel
+2026-10-28 16:16:17,070 [INFO] CADModel:105 - Init CAD model plugin
+2026-10-28 16:16:17,070 [INFO] PluginManage:359 - Loaded plugin cadmodel (category:power,tabindex:5)
+2026-10-28 16:16:17,071 [INFO] PluginManage:310 - Check plugin clock
+2026-10-28 16:16:17,107 [INFO] PluginManage:359 - Loaded plugin clock (category:base,tabindex:2)
+2026-10-28 16:16:17,107 [INFO] PluginManage:310 - Check plugin ddr
+2026-10-28 16:16:17,114 [INFO] PluginManage:359 - Loaded plugin ddr (category:tool,tabindex:6)
+2026-10-28 16:16:17,114 [INFO] PluginManage:310 - Check plugin filemanager
+2026-10-28 16:16:17,359 [INFO] PluginManage:359 - Loaded plugin filemanager (category:base,tabindex:10)
+2026-10-28 16:16:17,359 [INFO] PluginManage:310 - Check plugin ipmanager
+2026-10-28 16:16:17,375 [INFO] PluginManage:359 - Loaded plugin ipmanager (category:base,tabindex:5)
+2026-10-28 16:16:17,375 [INFO] PluginManage:310 - Check plugin lpbam
+2026-10-28 16:16:17,408 [INFO] PluginManage:359 - Loaded plugin lpbam (category:base,tabindex:0)
+2026-10-28 16:16:17,408 [INFO] PluginManage:310 - Check plugin memorymap
+2026-10-28 16:16:17,446 [INFO] PluginManage:359 - Loaded plugin memorymap (category:base,tabindex:4)
+2026-10-28 16:16:17,447 [INFO] PluginManage:310 - Check plugin pinoutandconfiguration
+2026-10-28 16:16:17,477 [INFO] PluginManage:359 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2026-10-28 16:16:17,477 [INFO] PluginManage:310 - Check plugin pinoutconfig
+2026-10-28 16:16:17,649 [WARN] SupportedApi:132 - Cannot load RTOS API schema: s4s-elt-must-match.1: The content of 'definitions' must match (annotation?, (simpleType | complexType)?, (unique | key | keyref)*)). A problem was found starting at: attribute.
+2026-10-28 16:16:17,901 [INFO] PluginManage:359 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2026-10-28 16:16:17,902 [INFO] PluginManage:310 - Check plugin power
+2026-10-28 16:16:17,942 [INFO] PluginManage:359 - Loaded plugin power (category:power,tabindex:4)
+2026-10-28 16:16:17,942 [INFO] PluginManage:310 - Check plugin projectmanager
+2026-10-28 16:16:17,973 [INFO] PluginManage:359 - Loaded plugin projectmanager (category:projectmanager,tabindex:4)
+2026-10-28 16:16:17,975 [INFO] PluginManage:310 - Check plugin rif
+2026-10-28 16:16:18,008 [INFO] PluginManage:359 - Loaded plugin rif (category:base,tabindex:3)
+2026-10-28 16:16:18,009 [INFO] PluginManage:310 - Check plugin thirdparty
+2026-10-28 16:16:18,577 [WARN] IntegrityCheckThread:84 - waiting for thirdparty lock release [integrity check]
+2026-10-28 16:16:18,578 [INFO] PluginManage:359 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2026-10-28 16:16:18,578 [INFO] IntegrityCheckThread:86 - entering critical section [integrity check]
+2026-10-28 16:16:18,578 [INFO] PluginManage:310 - Check plugin tools
+2026-10-28 16:16:18,578 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [1/15]
+2026-10-28 16:16:18,651 [INFO] PluginManage:359 - Loaded plugin tools (category:base,tabindex:7)
+2026-10-28 16:16:18,651 [INFO] PluginManage:310 - Check plugin tutovideos
+2026-10-28 16:16:18,988 [INFO] PluginManage:359 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2026-10-28 16:16:18,988 [INFO] PluginManage:310 - Check plugin updater
+2026-10-28 16:16:19,025 [INFO] PluginManage:359 - Loaded plugin updater (category:base,tabindex:12)
+2026-10-28 16:16:19,025 [INFO] PluginManage:310 - Check plugin userauth
+2026-10-28 16:16:19,032 [INFO] UserAuth:118 - Init User Auth plugin
+2026-10-28 16:16:19,033 [INFO] PluginManage:359 - Loaded plugin userauth (category:base,tabindex:14)
+2026-10-28 16:16:19,034 [INFO] PluginManage:283 - PluginManage : Loaded plugins [18]
+2026-10-28 16:16:19,393 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2026-10-28 16:16:19,584 [INFO] CADModel:165 - CPN selected for project level
+2026-10-28 16:16:19,585 [INFO] CADModel:114 - Register for checkConnection events
+2026-10-28 16:16:19,627 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:19,627 [INFO] PluginManager:220 - loadIPPluginJar : add adc
+2026-10-28 16:16:19,695 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:19,695 [INFO] PluginManager:220 - loadIPPluginJar : add aes
+2026-10-28 16:16:19,788 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:19,789 [INFO] PluginManager:220 - loadIPPluginJar : add can
+2026-10-28 16:16:19,840 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:19,840 [INFO] PluginManager:220 - loadIPPluginJar : add comp
+2026-10-28 16:16:19,912 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:19,912 [INFO] PluginManager:220 - loadIPPluginJar : add cryp
+2026-10-28 16:16:19,938 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:19,938 [INFO] PluginManager:220 - loadIPPluginJar : add ddr_ctrl_phy
+2026-10-28 16:16:19,997 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:19,997 [INFO] PluginManager:220 - loadIPPluginJar : add dfsdm
+2026-10-28 16:16:20,024 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:20,024 [INFO] PluginManager:220 - loadIPPluginJar : add dma
+2026-10-28 16:16:20,126 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:20,126 [INFO] PluginManager:220 - loadIPPluginJar : add dma3
+2026-10-28 16:16:20,240 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:20,240 [INFO] PluginManager:220 - loadIPPluginJar : add extmemmanager
+2026-10-28 16:16:20,292 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:20,292 [INFO] PluginManager:220 - loadIPPluginJar : add fatfs
+2026-10-28 16:16:20,396 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:20,396 [INFO] PluginManager:220 - loadIPPluginJar : add fmc
+2026-10-28 16:16:20,427 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:20,427 [INFO] PluginManager:220 - loadIPPluginJar : add freertos
+2026-10-28 16:16:20,466 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:20,466 [INFO] PluginManager:220 - loadIPPluginJar : add genericplugin
+2026-10-28 16:16:20,668 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:20,668 [INFO] PluginManager:220 - loadIPPluginJar : add gfxmmu
+2026-10-28 16:16:20,930 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:20,930 [INFO] PluginManager:220 - loadIPPluginJar : add gic
+2026-10-28 16:16:20,957 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:20,957 [INFO] PluginManager:220 - loadIPPluginJar : add gpio
+2026-10-28 16:16:21,150 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:21,151 [INFO] PluginManager:220 - loadIPPluginJar : add gtzc
+2026-10-28 16:16:21,226 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:21,226 [INFO] PluginManager:220 - loadIPPluginJar : add hash
+2026-10-28 16:16:21,331 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:21,332 [INFO] PluginManager:220 - loadIPPluginJar : add i2c
+2026-10-28 16:16:21,413 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:21,413 [INFO] PluginManager:220 - loadIPPluginJar : add i2s
+2026-10-28 16:16:21,505 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:21,505 [INFO] PluginManager:220 - loadIPPluginJar : add i3c
+2026-10-28 16:16:21,580 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [2/15]
+2026-10-28 16:16:21,764 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:21,765 [INFO] PluginManager:220 - loadIPPluginJar : add ipddr
+2026-10-28 16:16:21,945 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:21,945 [INFO] PluginManager:220 - loadIPPluginJar : add linkedlist
+2026-10-28 16:16:22,019 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,019 [INFO] PluginManager:220 - loadIPPluginJar : add lorawan
+2026-10-28 16:16:22,100 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,100 [INFO] PluginManager:220 - loadIPPluginJar : add ltdc
+2026-10-28 16:16:22,124 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,124 [INFO] PluginManager:220 - loadIPPluginJar : add mdma
+2026-10-28 16:16:22,154 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,154 [INFO] PluginManager:220 - loadIPPluginJar : add nvic
+2026-10-28 16:16:22,221 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,221 [INFO] PluginManager:220 - loadIPPluginJar : add opamp
+2026-10-28 16:16:22,347 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,347 [INFO] PluginManager:220 - loadIPPluginJar : add openamp
+2026-10-28 16:16:22,439 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,439 [INFO] PluginManager:220 - loadIPPluginJar : add pdm2pcm
+2026-10-28 16:16:22,469 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,472 [INFO] PluginManager:220 - loadIPPluginJar : add plateformsettings
+2026-10-28 16:16:22,518 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,519 [INFO] PluginManager:220 - loadIPPluginJar : add quadspi
+2026-10-28 16:16:22,582 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,584 [INFO] PluginManager:220 - loadIPPluginJar : add radio
+2026-10-28 16:16:22,613 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,613 [INFO] PluginManager:220 - loadIPPluginJar : add resmgrutility
+2026-10-28 16:16:22,726 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,726 [INFO] PluginManager:220 - loadIPPluginJar : add sai
+2026-10-28 16:16:22,804 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,804 [INFO] PluginManager:220 - loadIPPluginJar : add spi
+2026-10-28 16:16:22,948 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:22,949 [INFO] PluginManager:220 - loadIPPluginJar : add stm32_wpan
+2026-10-28 16:16:23,007 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:23,007 [INFO] PluginManager:220 - loadIPPluginJar : add tim
+2026-10-28 16:16:23,140 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:23,140 [INFO] PluginManager:220 - loadIPPluginJar : add touchsensing
+2026-10-28 16:16:23,195 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:23,195 [INFO] PluginManager:220 - loadIPPluginJar : add tracer_emb
+2026-10-28 16:16:23,251 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:23,251 [INFO] PluginManager:220 - loadIPPluginJar : add ts
+2026-10-28 16:16:23,295 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:23,295 [INFO] PluginManager:220 - loadIPPluginJar : add tsc
+2026-10-28 16:16:23,340 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:23,340 [INFO] PluginManager:220 - loadIPPluginJar : add ucpd
+2026-10-28 16:16:23,429 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:23,429 [INFO] PluginManager:220 - loadIPPluginJar : add usart
+2026-10-28 16:16:23,520 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2026-10-28 16:16:23,520 [INFO] PluginManager:220 - loadIPPluginJar : add usbx
+2026-10-28 16:16:23,719 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-10-28 16:16:23,770 [INFO] RulesReader:64 - Compatibility file has been processed (297 Rules)
+2026-10-28 16:16:23,797 [INFO] RulesReader:64 - Compatibility file has been processed (297 Rules)
+2026-10-28 16:16:23,811 [INFO] CADModel:165 - CPN selected for project level
+2026-10-28 16:16:23,811 [INFO] CADModel:114 - Register for checkConnection events
+2026-10-28 16:16:23,811 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-10-28 16:16:23,811 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2026-10-28 16:16:24,111 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-10-28 16:16:24,115 [INFO] CADModel:165 - CPN selected for project level
+2026-10-28 16:16:24,115 [INFO] CADModel:114 - Register for checkConnection events
+2026-10-28 16:16:24,115 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-10-28 16:16:24,117 [ERROR] CADModel:125 - Updater not yet initialized, retry later 
+2026-10-28 16:16:24,121 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-10-28 16:16:24,339 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-10-28 16:16:24,361 [INFO] DbMcusAds:53 - JSON generation date=Tue Oct 06 13:06:27 IST 2026 (1791272187704)
+2026-10-28 16:16:24,361 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-10-28 16:16:24,447 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2026-10-28 16:16:24,585 [INFO] ThirdPartyUpdaterWithRetryManager:70 - Updater plugin not ready yet. [3/15]
+2026-10-28 16:16:24,897 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-10-28 16:16:24,899 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-10-28 16:16:24,899 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-10-28 16:16:24,899 [WARN] DetailPanel:346 - Failed to get advertising image, set to default
+2026-10-28 16:16:24,899 [FATAL] Updater:351 - Updater called before beeing initialized
+2026-10-28 16:16:25,016 [ERROR] Updater:1198 - MainUpdater not yet initialized. External WinMGr cannot be set.
+2026-10-28 16:16:25,035 [INFO] Updater:1134 - Updater Version found : 6.13.0
+2026-10-28 16:16:25,064 [INFO] ApplicationProperties:184 - Using Application install path: C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809
+2026-10-28 16:16:26,696 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Oct 28, 2026 4:16:26 PM java.util.prefs.WindowsPreferences <init>
+2026-10-28 16:16:26,702 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Could not open/create prefs root node Software\JavaSoft\Prefs at root 0xffffffff80000002. Windows RegCreateKeyEx(...) returned error code 5.
+2026-10-28 16:16:26,702 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:27,508 [INFO] MainUpdater:2872 - connection check result : 10
+2026-10-28 16:16:27,512 [INFO] MainUpdater:289 - Updater Check For Update Now.
+2026-10-28 16:16:27,512 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.130
+2026-10-28 16:16:27,556 [INFO] McuFinderGlobals:63 - Set McuFinder mode to 2 (CubeIDE integrated)
+2026-10-28 16:16:27,573 [INFO] UserAuth:486 - Internet connection configuration mode: 1
+2026-10-28 16:16:27,599 [WARN] MainUpdater:1193 - Updater busy. Cannot search thirdparties
+2026-10-28 16:16:27,599 [INFO] ThirdPartyUpdaterWithRetryManager:96 - Updater plugin is busy. [1/15]
+2026-10-28 16:16:27,639 [INFO] JxBrowserEngine:152 - Initiate JxBrowser Engine with user profile folder
+2026-10-28 16:16:27,906 [INFO] CheckServerUpdateThread:120 - End of CheckServer Thread
+2026-10-28 16:16:30,094 [INFO] WebApp:168 - Instantiating new browser for Auth
+2026-10-28 16:16:31,592 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.5.0
+2026-10-28 16:16:31,680 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-MOTENVWB1.1.4.0
+2026-10-28 16:16:31,688 [INFO] WebApp:449 - Apply proxy settings
+2026-10-28 16:16:31,688 [INFO] WebApp:534 - Chromium requires no authentication
+2026-10-28 16:16:31,710 [INFO] WebApp:477 - Direct internet connection detected
+2026-10-28 16:16:31,726 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-ATR-ASTRA1.2.0.3
+2026-10-28 16:16:31,762 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-ATR-ASTRA1.2.0.2
+2026-10-28 16:16:31,791 [INFO] WebApp:880 - Register for checkConnection events
+2026-10-28 16:16:31,791 [INFO] WebApp:449 - Apply proxy settings
+2026-10-28 16:16:31,791 [INFO] WebApp:534 - Chromium requires no authentication
+2026-10-28 16:16:31,791 [INFO] WebApp:477 - Direct internet connection detected
+2026-10-28 16:16:31,799 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-SMBUS.2.1.1.pdsc: PDSC version is not supported
+2026-10-28 16:16:31,828 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SMBUS.2.1.0
+2026-10-28 16:16:31,917 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F7.1.1.0
+2026-10-28 16:16:31,954 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-FREERTOS.1.6.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:31,993 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-MOTENV1.5.1.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:32,032 [INFO] WebApp:187 - Connection restablished
+2026-10-28 16:16:32,232 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.3.0
+2026-10-28 16:16:32,354 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\WES.I-CUBE-Cesium.1.4.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:32,538 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.4.0
+2026-10-28 16:16:32,653 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-DISPLAY.3.0.0
+2026-10-28 16:16:32,746 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.1.1
+2026-10-28 16:16:32,782 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-MOTENVWB1.1.5.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:32,831 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC10.1.0.0
+2026-10-28 16:16:32,884 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ST60.1.1.0
+2026-10-28 16:16:32,947 [WARN] PackLoader:240 - Cannot read IP mode file for emotas.I-CUBE-CANOPEN.1.3.0
+2026-10-28 16:16:32,978 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-WBA.1.1.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:33,036 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.1.0
+2026-10-28 16:16:33,051 [INFO] WebApp:221 - Starting web application
+2026-10-28 16:16:33,053 [INFO] WebApp:579 - Web application path used C:\ST\STM32CubeIDE_1.17.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.13.0.202411220809\db\plugins\mcufinder\reactClient1\index.html
+2026-10-28 16:16:33,131 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-STBOX1.2.1.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:33,207 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-SMARTAG2.1.2.0
+2026-10-28 16:16:33,250 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-FLIGHT1.5.1.0
+2026-10-28 16:16:33,291 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-10-28 16:16:33,294 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-10-28 16:16:33,295 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-10-28 16:16:33,301 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-10-28 16:16:33,303 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2026-10-28 16:16:33,308 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WL.2.0.0
+2026-10-28 16:16:33,372 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.2.0
+2026-10-28 16:16:33,384 [INFO] UserAuth:486 - Internet connection configuration mode: 1
+2026-10-28 16:16:33,411 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE2.3.3.0
+2026-10-28 16:16:33,573 [WARN] PackLoader:240 - Cannot read IP mode file for Infineon.AIROC-Wi-Fi-Bluetooth-STM32.1.8.0
+2026-10-28 16:16:33,632 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC9.1.0.0
+2026-10-28 16:16:33,702 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE1.7.1.0
+2026-10-28 16:16:33,754 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfMQTT.1.19.2
+2026-10-28 16:16:33,788 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-FREERTOS.1.4.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:33,807 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:33,807 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:33,826 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-EEPRMA1.5.2.0
+2026-10-28 16:16:33,865 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSL.5.8.4
+2026-10-28 16:16:33,902 [WARN] PackLoader:240 - Cannot read IP mode file for Cesanta.I-CUBE-Mongoose.7.20.0
+2026-10-28 16:16:33,933 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST67W61.1.1.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:33,960 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-STAIOTCFT.1.1.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:34,271 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.12.0.0
+2026-10-28 16:16:34,469 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G0.1.1.0
+2026-10-28 16:16:34,506 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC4.3.0.0
+2026-10-28 16:16:34,546 [WARN] PackLoader:240 - Cannot read IP mode file for EmbeddedOffice.I-CUBE-FS-RTOS.1.0.1
+2026-10-28 16:16:34,586 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-WB05N.2.0.0
+2026-10-28 16:16:34,616 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfTPM.3.8.0
+2026-10-28 16:16:34,623 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:34,623 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:34,648 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TCPP.4.2.0
+2026-10-28 16:16:34,701 [WARN] PackLoader:240 - Cannot read IP mode file for RealThread.X-CUBE-RT-Thread_Nano.4.1.1
+2026-10-28 16:16:34,726 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-ATR-SIGFOX1.3.2.0
+2026-10-28 16:16:34,752 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-FREERTOS.1.5.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:34,784 [WARN] PackLoader:240 - Cannot read IP mode file for ITTIA_DB.I-CUBE-ITTIADB.8.9.0
+2026-10-28 16:16:34,819 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC6.3.2.0
+2026-10-28 16:16:34,847 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.2.1
+2026-10-28 16:16:34,875 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.2.0
+2026-10-28 16:16:34,993 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.12.1.0
+2026-10-28 16:16:35,263 [WARN] PackLoader:240 - Cannot read IP mode file for SEGGER.I-CUBE-embOS.1.3.1
+2026-10-28 16:16:35,457 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2026-10-28 16:16:35,580 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-STAIOTCFT.2.0.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:35,662 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC13.1.0.0
+2026-10-28 16:16:35,702 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-PM33A1.1.0.0
+2026-10-28 16:16:35,724 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:35,726 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:35,754 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F4.1.1.0
+2026-10-28 16:16:35,793 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ISPU.2.1.0
+2026-10-28 16:16:35,822 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-IPS.3.2.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:35,856 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.eDS-WB_DPC_TT-BIDIR.2.1.1
+2026-10-28 16:16:35,889 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC12.1.0.0
+2026-10-28 16:16:35,927 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L5.2.0.0
+2026-10-28 16:16:35,966 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.27.0
+2026-10-28 16:16:35,998 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC6.3.1.0
+2026-10-28 16:16:36,039 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALGOBUILD.1.5.0
+2026-10-28 16:16:36,073 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.eDS-WB_DPC_VIENNA.1.2.0
+2026-10-28 16:16:36,182 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.13.0.0
+2026-10-28 16:16:36,314 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.eDS-WB_DPC_3PH2L-BIDIR.1.1.1
+2026-10-28 16:16:36,337 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST67W61.1.3.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:36,358 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.26.0
+2026-10-28 16:16:36,378 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.26.1
+2026-10-28 16:16:36,403 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.FP-SNS-STAIOTCFT.1.0.0
+2026-10-28 16:16:36,425 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-DPower.1.3.0
+2026-10-28 16:16:36,461 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-10-28 16:16:36,461 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L4.2.0.0
+2026-10-28 16:16:36,463 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-10-28 16:16:36,463 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-10-28 16:16:36,463 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2026-10-28 16:16:36,492 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0
+2026-10-28 16:16:36,515 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-WB05N.2.1.0
+2026-10-28 16:16:36,550 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLEMGR.4.1.0
+2026-10-28 16:16:36,596 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-10-28 16:16:36,596 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-10-28 16:16:36,599 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WB.2.0.0
+2026-10-28 16:16:36,600 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-10-28 16:16:36,600 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-10-28 16:16:36,600 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-10-28 16:16:36,601 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-10-28 16:16:36,601 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2026-10-28 16:16:36,619 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:36,619 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:36,627 [WARN] ConditionMgr:438 - getConditionDescription Invalid condition id : Cortex-A Device cause : null
+2026-10-28 16:16:36,653 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2026-10-28 16:16:36,653 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2026-10-28 16:16:36,653 [WARN] ConditionMgr:1044 - genDependencies : Invalid condition id : Cortex-A Device cause : null
+2026-10-28 16:16:36,681 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-STSE01.2.0.0
+2026-10-28 16:16:36,711 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SUBG2.5.0.0
+2026-10-28 16:16:36,761 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G4.2.0.0
+2026-10-28 16:16:36,789 [WARN] PackLoader:240 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSH.1.4.20
+2026-10-28 16:16:36,817 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC7.2.0.0
+2026-10-28 16:16:36,839 [ERROR] Engine:466 - C:\Users\ksmuk\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-BLEMGR.4.2.0.pdsc: PDSC version is not supported
+2026-10-28 16:16:36,864 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALS.1.0.2
+2026-10-28 16:16:36,891 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-STSE01.1.0.0
+2026-10-28 16:16:36,930 [WARN] PackLoader:240 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOF1.3.4.3
+2026-10-28 16:16:36,943 [INFO] ThirdParty:978 - Integrity check success = true
+2026-10-28 16:16:36,943 [INFO] IntegrityCheckThread:100 - exiting critical section [integrity check]
+2026-10-28 16:16:36,943 [INFO] IntegrityCheckThread:103 - End integrity checks thread
+2026-10-28 16:16:37,580 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:37,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:38,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:38,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:39,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:39,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:40,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:40,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:41,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:41,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:42,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:42,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:43,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:43,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:44,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:44,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:45,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:45,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:46,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:46,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:47,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:47,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:48,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:48,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:49,606 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:49,607 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:50,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:50,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:51,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:51,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:52,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:52,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:53,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:53,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:54,630 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:54,631 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:55,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:55,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:56,633 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:56,633 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:57,639 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:57,639 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:58,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:58,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:16:59,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:16:59,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:00,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:00,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:00,681 [ERROR] AdobePublisher:162 - Exception while opening the connection: java.net.SocketTimeoutException: Read timed out
+2026-10-28 16:17:01,631 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:01,631 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:02,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:02,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:03,624 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:03,624 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:04,606 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:04,608 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:05,627 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:05,628 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:06,607 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:06,607 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:07,606 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:07,606 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:08,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:08,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:09,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:09,599 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:10,627 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:10,628 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:11,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:11,604 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:12,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:12,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:13,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:13,599 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:14,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:14,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:15,636 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:15,637 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:16,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:16,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:17,605 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:17,605 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:18,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:18,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:19,609 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:19,609 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:20,624 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:20,624 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:21,615 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:21,615 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:22,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:22,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:23,611 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:23,612 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:24,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:24,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:25,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:25,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:26,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:26,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:27,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:27,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:28,599 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:28,599 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:29,632 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:29,634 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:30,607 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:30,607 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:31,602 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:31,602 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:32,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:32,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:33,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:33,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:34,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:34,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:35,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:35,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:36,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:36,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:37,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:37,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:38,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:38,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:39,652 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:39,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:40,754 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:40,755 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:41,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:41,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:42,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:42,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:43,602 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:43,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:44,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:44,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:45,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:45,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:46,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:46,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:47,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:47,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:48,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:48,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:49,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:49,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:50,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:50,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:51,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:51,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:52,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:52,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:53,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:53,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:54,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:54,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:55,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:55,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:56,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:56,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:57,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:57,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:58,599 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:58,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:17:59,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:17:59,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:00,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:00,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:01,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:01,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:02,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:02,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:03,599 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:03,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:04,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:04,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:05,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:05,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:06,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:06,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:07,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:07,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:08,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:08,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:09,630 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:09,631 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:10,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:10,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:11,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:11,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:12,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:12,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:13,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:13,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:14,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:14,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:15,608 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:15,609 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:16,601 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:16,601 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:17,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:17,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:18,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:18,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:19,601 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:19,602 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:20,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:20,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:21,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:21,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:22,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:22,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:23,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:23,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:24,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:24,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:25,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:25,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:26,601 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:26,602 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:27,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:27,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:28,605 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:28,605 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:29,627 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:29,628 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:30,601 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:30,602 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:31,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:31,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:32,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:32,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:33,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:33,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:34,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:34,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:35,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:35,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:36,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:36,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:37,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:37,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:38,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:38,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:39,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:39,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:40,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:40,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:41,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:41,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:42,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:42,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:43,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:43,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:44,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:44,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:45,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:45,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:46,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:46,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:47,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:47,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:48,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:48,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:49,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:49,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:50,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:50,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:51,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:51,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:52,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:52,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:53,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:53,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:54,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:54,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:55,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:55,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:56,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:56,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:57,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:57,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:58,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:58,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:18:59,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:18:59,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:00,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:00,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:01,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:01,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:02,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:02,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:03,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:03,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:04,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:04,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:05,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:05,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:06,611 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:06,611 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:07,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:07,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:08,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:08,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:09,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:09,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:10,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:10,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:11,634 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:11,634 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:12,618 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:12,619 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:13,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:13,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:14,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:14,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:15,608 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:15,609 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:16,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:16,601 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:17,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:17,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:18,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:18,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:19,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:19,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:20,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:20,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:21,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:21,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:22,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:22,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:23,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:23,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:24,612 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:24,612 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:25,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:25,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:26,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:26,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:27,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:27,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:28,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:28,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:29,580 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:29,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:30,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:30,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:31,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:31,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:32,579 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:32,579 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:33,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:33,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:34,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:34,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:35,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:35,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:36,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:36,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:37,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:37,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:38,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:38,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:39,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:39,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:40,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:40,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:41,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:41,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:42,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:42,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:43,622 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:43,622 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:44,573 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:44,573 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:45,618 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:45,619 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:46,570 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:46,570 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:47,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:47,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:49,191 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:49,192 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:49,726 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:49,727 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:50,673 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:50,674 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:51,630 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:51,631 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:52,749 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:52,750 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:53,921 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:53,921 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:54,683 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:54,683 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:55,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:55,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:56,695 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:56,695 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:57,773 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:57,773 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:58,645 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:58,646 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:19:59,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:19:59,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:00,617 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:00,617 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:01,618 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:01,618 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:02,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:02,604 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:03,641 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:03,642 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:04,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:04,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:05,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:05,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:06,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:06,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:07,606 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:07,606 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:08,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:08,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:09,611 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:09,612 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:10,703 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:10,703 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:11,625 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:11,625 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:12,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:12,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:13,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:13,604 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:14,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:14,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:15,608 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:15,609 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:16,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:16,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:17,599 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:17,599 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:18,703 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:18,704 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:19,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:19,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:20,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:20,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:21,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:21,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:22,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:22,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:23,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:23,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:24,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:24,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:25,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:25,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:26,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:26,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:27,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:27,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:28,611 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:28,612 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:29,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:29,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:30,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:30,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:31,614 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:31,614 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:32,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:32,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:33,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:33,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:34,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:34,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:35,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:35,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:36,606 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:36,606 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:37,607 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:37,608 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:38,614 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:38,614 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:39,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:39,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:40,599 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:40,600 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:41,602 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:41,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:42,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:42,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:43,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:43,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:44,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:44,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:45,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:45,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:46,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:46,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:47,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:47,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:48,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:48,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:49,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:49,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:50,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:50,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:51,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:51,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:52,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:52,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:53,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:53,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:54,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:54,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:55,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:55,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:56,695 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:56,695 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:57,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:57,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:58,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:58,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:20:59,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:20:59,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:00,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:00,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:01,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:01,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:02,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:02,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:03,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:03,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:04,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:04,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:05,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:05,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:06,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:06,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:07,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:07,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:08,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:08,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:09,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:09,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:10,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:10,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:11,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:11,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:12,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:12,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:13,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:13,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:14,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:14,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:15,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:15,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:16,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:16,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:17,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:17,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:18,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:18,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:19,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:19,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:20,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:20,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:21,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:21,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:22,580 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:22,580 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:23,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:23,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:24,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:24,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:25,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:25,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:26,571 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:26,571 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:27,604 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:27,604 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:28,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:28,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:29,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:29,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:30,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:30,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:31,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:31,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:32,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:32,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:33,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:33,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:34,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:34,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:35,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:35,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:36,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:36,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:37,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:37,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:38,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:38,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:39,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:39,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:40,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:40,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:41,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:41,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:42,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:42,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:43,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:43,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:44,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:44,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:45,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:45,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:46,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:46,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:47,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:47,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:48,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:48,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:49,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:49,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:50,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:50,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:51,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:51,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:52,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:52,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:53,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:53,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:54,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:54,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:55,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:55,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:56,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:56,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:57,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:57,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:58,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:58,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:21:59,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:21:59,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:00,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:00,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:01,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:01,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:02,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:02,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:03,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:03,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:04,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:04,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:05,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:05,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:06,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:06,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:07,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:07,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:08,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:08,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:09,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:09,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:10,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:10,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:11,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:11,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:12,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:12,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:13,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:13,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:14,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:14,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:15,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:15,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:16,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:16,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:17,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:17,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:18,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:18,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:19,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:19,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:20,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:20,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:21,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:21,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:22,742 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:22,742 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:23,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:23,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:24,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:24,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:25,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:25,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:26,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:26,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:27,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:27,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:28,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:28,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:29,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:29,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:30,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:30,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:31,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:31,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:32,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:32,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:33,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:33,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:34,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:34,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:35,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:35,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:36,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:36,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:37,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:37,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:38,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:38,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:39,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:39,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:40,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:40,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:41,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:41,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:42,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:42,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:43,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:43,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:44,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:44,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:45,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:45,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:46,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:46,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:47,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:47,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:48,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:48,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:49,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:49,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:50,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:50,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:51,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:51,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:52,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:52,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:53,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:53,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:54,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:54,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:55,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:55,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:56,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:56,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:57,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:57,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:58,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:58,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:22:59,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:22:59,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:00,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:00,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:01,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:01,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:02,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:02,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:03,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:03,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:04,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:04,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:05,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:05,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:06,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:06,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:07,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:07,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:08,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:08,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:09,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:09,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:10,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:10,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:11,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:11,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:12,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:12,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:13,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:13,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:14,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:14,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:15,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:15,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:16,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:16,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:17,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:17,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:18,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:18,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:19,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:19,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:20,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:20,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:21,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:21,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:22,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:22,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:23,593 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:23,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:24,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:24,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:25,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:25,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:26,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:26,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:27,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:27,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:28,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:28,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:29,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:29,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:30,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:30,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:31,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:31,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:32,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:32,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:33,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:33,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:34,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:34,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:35,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:35,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:36,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:36,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:37,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:37,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:38,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:38,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:39,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:39,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:40,624 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:40,624 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:41,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:41,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:42,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:42,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:43,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:43,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:44,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:44,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:45,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:45,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:46,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:46,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:47,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:47,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:48,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:48,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:49,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:49,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:50,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:50,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:51,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:51,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:52,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:52,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:53,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:53,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:54,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:54,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:55,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:55,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:56,580 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:56,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:57,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:57,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:58,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:58,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:23:59,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:23:59,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:00,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:00,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:01,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:01,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:02,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:02,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:03,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:03,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:04,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:04,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:05,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:05,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:06,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:06,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:07,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:07,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:08,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:08,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:09,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:09,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:10,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:10,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:11,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:11,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:12,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:12,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:13,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:13,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:14,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:14,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:15,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:15,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:16,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:16,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:17,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:17,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:18,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:18,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:19,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:19,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:20,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:20,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:21,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:21,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:22,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:22,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:23,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:23,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:24,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:24,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:25,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:25,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:26,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:26,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:27,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:27,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:28,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:28,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:29,580 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:29,580 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:30,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:30,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:31,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:31,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:32,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:32,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:33,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:33,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:34,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:34,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:35,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:35,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:36,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:36,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:37,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:37,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:38,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:38,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:39,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:39,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:40,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:40,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:41,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:41,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:42,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:42,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:43,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:43,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:44,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:44,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:45,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:45,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:46,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:46,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:47,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:47,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:48,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:48,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:49,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:49,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:50,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:50,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:51,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:51,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:52,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:52,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:53,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:53,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:54,606 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:54,606 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:55,594 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:55,595 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:56,580 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:56,580 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:57,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:57,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:58,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:58,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:24:59,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:24:59,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:00,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:00,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:01,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:01,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:02,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:02,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:03,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:03,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:04,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:04,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:05,604 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:05,605 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:06,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:06,598 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:07,605 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:07,605 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:08,610 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:08,610 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:09,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:09,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:10,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:10,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:11,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:11,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:12,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:12,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:13,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:13,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:14,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:14,597 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:15,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:15,592 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:16,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:16,596 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:17,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:17,603 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:18,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:18,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:19,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:19,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:20,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:20,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:21,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:21,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:22,590 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:22,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:23,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:23,587 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:24,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:24,591 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:25,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:25,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:26,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:26,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:27,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:27,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:28,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:28,589 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:29,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:29,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:30,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:30,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:31,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:31,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:32,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:32,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:33,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:33,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:34,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:34,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:35,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:35,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:36,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:36,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:37,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:37,588 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:38,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:38,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:39,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:39,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:40,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:40,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:41,579 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:41,579 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:42,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:42,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:43,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:43,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:44,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:44,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:45,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:45,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:46,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:46,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:47,580 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:47,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:48,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:48,583 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:49,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:49,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:50,581 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:50,582 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:51,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:51,586 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:52,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:52,584 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:53,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:53,585 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-10-28 16:25:54,864 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] [Fatal Error] :1:1: Premature end of file.
+2026-10-28 16:25:54,864 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 

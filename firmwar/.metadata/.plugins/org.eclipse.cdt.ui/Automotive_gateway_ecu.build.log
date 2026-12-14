@@ -1,0 +1,10 @@
+21:41:48 **** Incremental Build of configuration Debug for project Automotive_gateway_ecu ****
+make -j8 all 
+arm-none-eabi-size  Automotive_gateway_ecu.elf 
+   text	   data	    bss	    dec	    hex	filename
+  29220	    108	  20804	  50132	   c3d4	Automotive_gateway_ecu.elf
+Finished building: default.size.stdout
+ 
+
+21:41:49 Build Finished. 0 errors, 0 warnings. (took 615ms)
+

@@ -1,0 +1,3 @@
+../Core/Src/drv_can.c:5:19:DRV_CAN_Init	1
+../Core/Src/drv_can.c:10:19:DRV_CAN_Transmit	4
+../Core/Src/drv_can.c:32:19:DRV_CAN_Receive	5

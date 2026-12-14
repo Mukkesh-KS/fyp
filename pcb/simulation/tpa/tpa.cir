@@ -1,0 +1,62 @@
+* TPA6211A1 - LTspice behavioral test
+* 5 V supply
+* Differential input
+* 8 ohm BTL load
+* Gain = 2 V/V
+
+.param VCC=5
+.param GAIN=2
+.param F=1k
+.param VINPK=10m
+
+* =========================================================
+* POWER SUPPLY
+* =========================================================
+VDD vdd 0 {VCC}
+
+* =========================================================
+* DIFFERENTIAL INPUT
+* 2.5 V common mode
+* 10 mV peak each input
+* 180 degree phase difference
+* =========================================================
+VINP inp 0 SINE(2.5 {VINPK} {F} 0 0 0)
+VINN inn 0 SINE(2.5 {VINPK} {F} 0 0 180)
+
+* =========================================================
+* INPUT DIFFERENTIAL VOLTAGE
+* =========================================================
+E_DIFF ndiff 0 VALUE={V(inp)-V(inn)}
+
+* =========================================================
+* TPA6211A1 BEHAVIORAL DIFFERENTIAL AMPLIFIER
+* Gain = 2 V/V
+*
+* Each output is centered at VCC/2.a
+* Differential output = GAIN * (INP-INN)
+* =========================================================
+E_OUTP outp 0 VALUE={VCC/2 + (GAIN/2)*V(ndiff)}
+E_OUTN outn 0 VALUE={VCC/2 - (GAIN/2)*V(ndiff)}
+
+* =========================================================
+* 8 OHM DIFFERENTIAL LOAD
+* =========================================================
+RLOAD outp outn 8
+
+* =========================================================
+* OUTPUT PROBES
+* =========================================================
+RPROBEP outp outp_probe 1m
+RPROBEN outn outn_probe 1m
+
+* =========================================================
+* TRANSIENT ANALYSIS
+* =========================================================
+.tran 0 20m 0 1u
+
+* =========================================================
+* SAVE THE IMPORTANT SIGNALS
+* =========================================================
+.save V(inp) V(inn) V(outp) V(outn) V(outp,outn)
+
+.end
